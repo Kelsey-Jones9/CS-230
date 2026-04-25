@@ -1,3 +1,18 @@
+Portfolio Reflection: Draw It or Lose It Software Design
+
+The Gaming Room wanted to expand their Android game, Draw It or Lose It, into a web-based application that supports multiple platforms and real-time multiplayer gameplay. The system needed to allow multiple teams and players, ensure unique names for all entities, and maintain a single instance of the game service for consistency and performance.
+
+I did well in organizing the system using object-oriented design principles and clearly applying design patterns like Singleton for managing a single game service instance and Iterator for handling collections. The domain model was structured clearly, showing relationships between games, teams, and players.
+
+Working through the design document before coding helped me plan the system more effectively and identify requirements like scalability, concurrency, and security early. This made the development process more structured and reduced uncertainty.
+
+If I could revise one part, I would improve the System Architecture View by adding more detail or a diagram to better explain how the system components interact in a distributed environment.
+
+I interpreted user needs by focusing on accessibility, scalability, and consistent gameplay across devices. Designing with the user in mind is important because it ensures the system is reliable, usable, and meets real-world expectations.
+
+My design approach involved breaking the system into components, using UML modeling, and applying design patterns to keep the structure organized. In the future, I would continue using these strategies while also incorporating more cloud-based and microservices design practices for scalability and flexibility.
+
+
 # CS-230
 SNHU
  
